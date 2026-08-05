@@ -1,0 +1,11 @@
+// Fork-only: deploys the built site as an assets-only Cloudflare Worker.
+// Upstream (galuszkak/ndc-clearance) deploys to Netlify and does not use this file.
+{
+    "name": "ndc-clearance",
+    "compatibility_date": "2026-08-05",
+    "assets": {
+        "directory": "./dist",
+        "html_handling": "auto-trailing-slash",
+        "not_found_handling": "404-page"
+    }
+}
